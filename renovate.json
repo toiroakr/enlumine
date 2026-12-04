@@ -8,7 +8,8 @@
     {
       "matchDatasources": ["npm"],
       "matchPackageNames": ["@twinkleplop/*"],
-      "groupName": "twinkleplop"
+      "groupName": "twinkleplop",
+      "separateMajorMinor": false
     }
   ]
 }
