@@ -3,5 +3,13 @@
   "extends": ["config:best-practices"],
   "labels": ["dependencies"],
   "prConcurrentLimit": 5,
-  "gitIgnoredAuthors": ["271965483+toiroakr-release-bot[bot]@users.noreply.github.com"]
+  "gitIgnoredAuthors": ["271965483+toiroakr-release-bot[bot]@users.noreply.github.com"],
+  "packageRules": [
+    {
+      "matchDatasources": ["npm"],
+      "matchPackageNames": ["@twinkleplop/*"],
+      "groupName": "twinkleplop",
+      "separateMajorMinor": false
+    }
+  ]
 }
