@@ -34,7 +34,7 @@
     "@twinkleplop/json": "0.1.7",
     "@twinkleplop/sql": "0.1.7",
     "@twinkleplop/typescript": "0.1.7",
-    "@types/node": "^22.0.0",
+    "@types/node": "22.20.7",
     "@types/react": "19.3.3",
     "esbuild": "0.28.2",
     "graphql": "17.0.2",
@@ -42,7 +42,7 @@
     "react-dom": "19.3.1",
     "rolldown": "1.2.14",
     "terser": "5.51.4",
-    "typescript": "^5.9.0"
+    "typescript": "5.9.3"
   },
   "packageManager": "pnpm@12.21.0"
 }
