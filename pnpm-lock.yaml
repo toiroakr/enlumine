@@ -195,7 +195,7 @@ snapshots:
 				"react": "19.3.1",
 				"react-dom": "19.3.1",
 				"rolldown": "1.2.14",
-				"terser": "5.51.2",
+				"terser": "5.51.4",
 				"typescript": {
 					"specifier": "^5.9.0",
 					"version": "5.9.3",
@@ -1144,8 +1144,8 @@ snapshots:
 			"engines": {"node": ">=0.10.0"},
 		},
 
-		"terser@5.51.2": {
-			"integrity": "sha512-bWnjSNscmuI+GJze6ZupnHP8G/cTcsJF+bXCeQknk2SHQsgbNJnLrqiH9jZ2W4STPVXH2mDKKRX3iwPhc9Cn/Q==",
+		"terser@5.51.4": {
+			"integrity": "sha512-VPi1CkDvCWLGUVIToctNBG+NdHbSXwOPjHJnQ3pdB0XknaldnI76wSkAFOGxV2ZdkzOP5d6gpQ5c58XvDghRvw==",
 			"engines": {"node": ">=10"},
 			"hasBin": true,
 			"dependencies": {
