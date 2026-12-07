@@ -34,7 +34,7 @@
     "@twinkleplop/json": "0.1.7",
     "@twinkleplop/sql": "0.1.7",
     "@twinkleplop/typescript": "0.1.7",
-    "@types/node": "22.20.7",
+    "@types/node": "26.6.11",
     "@types/react": "19.3.3",
     "esbuild": "0.28.2",
     "graphql": "17.1.0",
