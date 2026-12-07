@@ -191,15 +191,15 @@ snapshots:
 		".": {
 			"devDependencies": {
 				"@changesets/cli": "3.1.0",
-				"@twinkleplop/core": "0.3.1",
-				"@twinkleplop/css": "0.1.7",
-				"@twinkleplop/graphql": "0.2.1",
-				"@twinkleplop/html": "0.1.7",
-				"@twinkleplop/javascript": "0.1.7",
-				"@twinkleplop/json": "0.1.7",
-				"@twinkleplop/sql": "0.1.7",
-				"@twinkleplop/typescript": "0.1.7",
-				"@types/node": "22.20.7",
+				"@twinkleplop/core": "0.4.1",
+				"@twinkleplop/css": "0.1.10",
+				"@twinkleplop/graphql": "0.2.4",
+				"@twinkleplop/html": "0.1.10",
+				"@twinkleplop/javascript": "0.1.10",
+				"@twinkleplop/json": "0.1.10",
+				"@twinkleplop/sql": "0.1.10",
+				"@twinkleplop/typescript": "0.1.10",
+				"@types/node": "26.6.11",
 				"@types/react": "19.3.3",
 				"@typescript/native": "npm:typescript@7.0.2",
 				"esbuild": "0.28.2",
@@ -885,68 +885,68 @@ snapshots:
 			"integrity": "sha512-2j9bGt5Jh8hj+vPtgzPtl72j0yRxHAyumoo6TNfAjsLB04UtpSvPbPcDcBMxz7n+9CYB0c1GxQFxYRg2jimqGw==",
 		},
 
-		"@twinkleplop/core@0.3.1": {
-			"integrity": "sha512-fMbce7NcJlVROsyI34tz3DCWkAWRWLRlBNCbgwz36mm6yoEO09eyafi8JRN5HJGQIzMr0qjXQ3t3asc7MFSh8Q==",
+		"@twinkleplop/core@0.4.1": {
+			"integrity": "sha512-NOErtBHmvj2HHQZut5auMTiPRNQO5/FO6IUtVunoRiaPV6bSmO+DYUPwo2AJck6NnaH9/iteD9uk8Pt1Liso8w==",
 		},
 
-		"@twinkleplop/css@0.1.7": {
-			"integrity": "sha512-eznre7EgC0IBE3/jqAUKXG2S4iWLczOSAxwLnknS+9BQQGuD82u2A2rCok94E+nMpjkeshhbSvnQxDSEo8YpUA==",
+		"@twinkleplop/css@0.1.10": {
+			"integrity": "sha512-WKJ6jWbjoN6j9+ZMYR1HipkoQdxKf822NBeZIs8FlihN7moAo21oa80hW0MK0RB2/MuBs7AH40eG90BCVo7OzQ==",
 			"dependencies": {
-				"@twinkleplop/core": "0.3.1",
+				"@twinkleplop/core": "0.4.1",
 			},
 		},
 
-		"@twinkleplop/graphql@0.2.1": {
-			"integrity": "sha512-hZeiawkMElrRICfncl5X4oW6lO+YXgwqIRMwvSHNzH/J7cpi6gHrZnwnDT5Ave4xJDTaPGj+93wB4jzW3OjTGg==",
+		"@twinkleplop/graphql@0.2.4": {
+			"integrity": "sha512-KjamCthjFxBdPTeAhlVUcOO71QFLwLQuHa7aCI8b8rZk2lzepqQgdHWwplRmk0pRnqiKcwfYzHcaJO17UU/gmA==",
 			"dependencies": {
-				"@twinkleplop/core": "0.3.1",
+				"@twinkleplop/core": "0.4.1",
 			},
 		},
 
-		"@twinkleplop/html@0.1.7": {
-			"integrity": "sha512-tpc+I1OXR5UJYkIhna74rxxEBYUJMWTNkjAVH9sA6fKeWq9lmbLRhutb10PHeMuF6BTHuHgD9oyET7yKdZGeQA==",
+		"@twinkleplop/html@0.1.10": {
+			"integrity": "sha512-lJcIkpptTyXZTgGBQG4zIb367RikwfZ6jboA0/TiJcDn8htMpS0AyvUbe7c4j4p2h8/jdrrUBMseHoyQx+EPsA==",
 			"dependencies": {
-				"@twinkleplop/core": "0.3.1",
-				"@twinkleplop/css": "0.1.7",
-				"@twinkleplop/javascript": "0.1.7",
+				"@twinkleplop/core": "0.4.1",
+				"@twinkleplop/css": "0.1.10",
+				"@twinkleplop/javascript": "0.1.10",
 			},
 		},
 
-		"@twinkleplop/javascript@0.1.7": {
-			"integrity": "sha512-qZDFx0bTM8YdKBTCxIS+6dZ1itaTnn1Udf2wFW5Uo+S6liGm40Lq2rlCk3PYa+Hm4lmX6HSzFeO4ZaDqk6Cn9Q==",
+		"@twinkleplop/javascript@0.1.10": {
+			"integrity": "sha512-H9z7NuWdurIlWi2tIwfYq2WIBeHMx6fGdOCx3NRHCXJm/XltZJfb6t5bg+ZpaoqzAKSR0SSG9MOKwP8Prg7P8Q==",
 			"dependencies": {
-				"@twinkleplop/core": "0.3.1",
-				"@twinkleplop/css": "0.1.7",
-				"@twinkleplop/html": "0.1.7",
+				"@twinkleplop/core": "0.4.1",
+				"@twinkleplop/css": "0.1.10",
+				"@twinkleplop/html": "0.1.10",
 			},
 		},
 
-		"@twinkleplop/json@0.1.7": {
-			"integrity": "sha512-3V2BmcvHCF7MTmDxNSk0sliZqwW1BDB29ZQY2W07auiOGyPQJVhYPiyeoIIN51Q02YnvSg+hxfXSRY9FptMJKg==",
+		"@twinkleplop/json@0.1.10": {
+			"integrity": "sha512-Ho7SPOy4JA6upxl5+I6Z1HD3czQXVLgO0MjdDohcC3BF/lvCtBFdlohqOLVG4VH57jVTO8Ncv/LqN+sg9nQOuA==",
 			"dependencies": {
-				"@twinkleplop/core": "0.3.1",
+				"@twinkleplop/core": "0.4.1",
 			},
 		},
 
-		"@twinkleplop/sql@0.1.7": {
-			"integrity": "sha512-H0KA5WVohc6IwEQce1S0CZQrt0eXnlkuuYlHxFa8GCj/q82mFg3YvtiPASUSmOKERWN52/yzdT6K0opvlVIT/A==",
+		"@twinkleplop/sql@0.1.10": {
+			"integrity": "sha512-AJs+Y42wB/8bTlEw7lGleqGLrQyG+zyWfuxkIBCn6+xxyvPH5nZAzhRbBFj1VmfKaHOilPhGw+KArnaSkwQeeg==",
 			"dependencies": {
-				"@twinkleplop/core": "0.3.1",
+				"@twinkleplop/core": "0.4.1",
 			},
 		},
 
-		"@twinkleplop/typescript@0.1.7": {
-			"integrity": "sha512-3lVdFUnOc40QQUJPnmTsiyTf7+RSEoXhDnmMwkUQ5Kzgemkk6eeXQGietPjxro8k+QuTAY/aQuWOtR/nUgfENw==",
+		"@twinkleplop/typescript@0.1.10": {
+			"integrity": "sha512-B8nt+6mO2jOvoIquYb3QJpEnJIbDg4hQx3vNlD9HriVmQ7Re6qHoBx2Cn+OrRuGG3VMJlg73beYhfrjQKy+H7Q==",
 			"dependencies": {
-				"@twinkleplop/core": "0.3.1",
-				"@twinkleplop/javascript": "0.1.7",
+				"@twinkleplop/core": "0.4.1",
+				"@twinkleplop/javascript": "0.1.10",
 			},
 		},
 
-		"@types/node@22.20.7": {
-			"integrity": "sha512-F/Mcc4pD3YwXQCG50hb8BjB5RmrOere6hge7n2XHf0V8tpkZOVEjwYv9Ql7n0MpMn8Bv7+q12P9w6UHsBm0Sfw==",
+		"@types/node@26.6.11": {
+			"integrity": "sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==",
 			"dependencies": {
-				"undici-types": "6.21.0",
+				"undici-types": "8.9.0",
 			},
 		},
 
@@ -1393,8 +1393,8 @@ snapshots:
 			},
 		},
 
-		"undici-types@6.21.0": {
-			"integrity": "sha512-iwDZqg0QAGrg9Rav5H4n0M64c3mkR59cJ6wQp+7C4nI0gsmExaedaYLNO44eT4AtBBwjbTiGPMlt2Md0T9H9JQ==",
+		"undici-types@8.9.0": {
+			"integrity": "sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==",
 		},
 
 		"yaml@2.9.1": {
