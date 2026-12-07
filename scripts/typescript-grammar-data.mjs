@@ -38,11 +38,11 @@ async function jsdocGrammar() {
 }
 
 const pinned={
-  core:"ea4ad1a0833303c6c11c1924c3f62b9bfcbdc7830f0aa97e8e73be5f154bbeaf",
-  typescript:"56e9d6cbbd34d34abde7f8f39ddf77f4b2f4098c5852aeb4b0f35ef8e69b334c",
-  javascript:"5ff33006ab9a1cda1fb230a78963f98c771afe98321be96d9fe74c89be3b4937",
-  html:"d6333653b7512ea2d3913bb087ddf954c707c1a1fd06fcf79b6b12644662c103",
-  css:"fb4085e7b71e5bbf58a2901d6304e5f615268d89bff9c0c36bae16a5d8cb182a",
+  core:"1c6c328337dc419dae9ee8909f86cf8c75507f8de36aaab363a070d9bb961e20",
+  typescript:"e2f8fb3041b06dc0cc9eac4a8ba6214c202f98e72756b12e231af164d6b8a73d",
+  javascript:"c521f505e30640244db67efe59b0bf0c68ff1cc1736efd9c3b6ecc74b220fe29",
+  html:"ee489a2110f01febae59cf96867c748ac355a8d63b54ce95b8bd8720ccb62efc",
+  css:"e9027ffebaf835e0e3b0e8818c0c441a6731fcacc1ab701584b65c710e822b6c",
 };
 
 async function signature(name) {
