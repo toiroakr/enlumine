@@ -36,13 +36,14 @@
     "@twinkleplop/typescript": "0.1.7",
     "@types/node": "22.20.7",
     "@types/react": "19.3.3",
+    "@typescript/native": "npm:typescript@7.0.2",
     "esbuild": "0.28.2",
     "graphql": "17.1.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "rolldown": "1.4.0",
     "terser": "5.51.4",
-    "typescript": "7.0.2"
+    "typescript": "npm:@typescript/typescript6@6.0.2"
   },
   "packageManager": "pnpm@12.26.0"
 }

@@ -65,7 +65,7 @@ try {
     postgresqlLines(['SELECT 1'])[0].tokens.slice();
     graphqlLines(['field'])[0].token_types.slice();
   `);
-  run(process.execPath, [resolve(root, "node_modules/typescript/bin/tsc"), "--noEmit", "--strict", "--target", "ES2022", "--module", "NodeNext", "--moduleResolution", "NodeNext", "consumer.mts"], minimal);
+  run(process.execPath, [resolve(root, "node_modules/@typescript/native/bin/tsc"), "--noEmit", "--strict", "--target", "ES2022", "--module", "NodeNext", "--moduleResolution", "NodeNext", "consumer.mts"], minimal);
   await writeFile(resolve(consumer, "package.json"), '{"private":true,"type":"module"}');
   run("npm", ["install", "--ignore-scripts", "--no-audit", "--no-fund", ...["core", "json", "terminal", "html", "react"].map(name => archives.get(name)), "react-dom"], consumer);
   run(process.execPath, ["--input-type=module", "-e", `
@@ -120,7 +120,7 @@ try {
     if (lexical) lexical.tokens.slice();
   `;
   await writeFile(resolve(consumer, "consumer.mts"), source);
-  run(process.execPath, [resolve(root, "node_modules/typescript/bin/tsc"), "--noEmit", "--strict", "--target", "ES2022", "--module", "NodeNext", "--moduleResolution", "NodeNext", "consumer.mts"], consumer);
+  run(process.execPath, [resolve(root, "node_modules/@typescript/native/bin/tsc"), "--noEmit", "--strict", "--target", "ES2022", "--module", "NodeNext", "--moduleResolution", "NodeNext", "consumer.mts"], consumer);
   run(process.execPath,["--input-type=module","-e",`
     import assert from 'node:assert/strict';
     import {tokenizeFragment} from '@enlumine/graphql';

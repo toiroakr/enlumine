@@ -201,13 +201,14 @@ snapshots:
 				"@twinkleplop/typescript": "0.1.7",
 				"@types/node": "22.20.7",
 				"@types/react": "19.3.3",
+				"@typescript/native": "npm:typescript@7.0.2",
 				"esbuild": "0.28.2",
 				"graphql": "17.1.0",
 				"react": "19.3.1",
 				"react-dom": "19.3.1",
 				"rolldown": "1.4.0",
 				"terser": "5.51.4",
-				"typescript": "7.0.2",
+				"typescript": "npm:@typescript/typescript6@6.0.2",
 			},
 		},
 
@@ -1116,6 +1117,14 @@ snapshots:
 			"optional": true,
 		},
 
+		"@typescript/typescript6@6.0.2": {
+			"integrity": "sha512-mbCddXd+jm7hfx7w2YU64/Av4/NqqeG3GoRZgxPcgoTxYjhrcfJRw9ULch71SS4G+Q3bOXFhRvPqjguN0Hyp5w==",
+			"hasBin": true,
+			"dependencies": {
+				"@typescript/old": "typescript@6.0.3",
+			},
+		},
+
 		"acorn@8.19.0": {
 			"integrity": "sha512-oJlA3XiRm7Cyk6qFD2Jn8ak9B7jSy0qy00ADO3+8dpT0LSjFihQYv4C02LFCSYJV3Q37xYwwRy5m+IpIiUzqWw==",
 			"engines": {"node": ">=0.4.0"},
@@ -1348,6 +1357,12 @@ snapshots:
 				"fdir": "6.5.0",
 				"picomatch": "4.0.7",
 			},
+		},
+
+		"typescript@6.0.3": {
+			"integrity": "sha512-y2TvuxSZPDyQakkFRPZHKFm+KKVqIisdg9/CZwm9ftvKXLP8NRWj38/ODjNbr43SsoXqNuAisEf1GdCxqWcdBw==",
+			"engines": {"node": ">=14.17"},
+			"hasBin": true,
 		},
 
 		"typescript@7.0.2": {

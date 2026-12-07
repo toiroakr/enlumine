@@ -472,7 +472,7 @@ const packages = ["core", ...languages, "terminal", "html", "react", "enlumine"]
 for (const name of packages)
   await rm(resolve(outputRoot, "packages", name, "dist"), { recursive: true, force: true });
 await rm(resolve(generated, "types"), { recursive: true, force: true });
-const types = spawnSync(process.execPath, [resolve(root, "node_modules/typescript/bin/tsc"), "--emitDeclarationOnly"], {
+const types = spawnSync(process.execPath, [resolve(root, "node_modules/@typescript/native/bin/tsc"), "--emitDeclarationOnly"], {
   cwd: root,
   stdio: "inherit",
 });
