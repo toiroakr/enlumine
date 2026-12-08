@@ -201,6 +201,6 @@ Third-party copyright and permission notices are retained in `THIRD_PARTY_NOTICE
 
 [MIT](LICENSE). Third-party notices and permission terms are retained in `THIRD_PARTY_NOTICES.txt`.
 
-### Property-based tests
+## Property-based tests
 
 Run `pnpm build && node --test test/properties.test.mjs` to check token tables, Unicode token coverage, and HTML and terminal source preservation with fast-check. Failing runs report a seed and shrink path for reproduction.
