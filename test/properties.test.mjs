@@ -1,7 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { stripVTControlCharacters } from "node:util";
-import { decodeHTML } from "entities";
 import fc from "fast-check";
 import { tokenize } from "../packages/core/dist/index.js";
 import json from "../packages/json/dist/index.js";
@@ -61,7 +60,9 @@ test("token ranges cover every code unit once and survive later tokenizations", 
 test("HTML highlighting preserves source text after tags and entities are decoded", () => {
   fc.assert(fc.property(source, fc.constantFrom(...Object.keys(tokenizers)), (text, language) => {
     const rendered = html(text, { tokenizer: tokenizers[language] });
-    assert.equal(decodeHTML(rendered.replace(/<span\b[^>]*>|<\/span>/g, "")), text);
+    const decoded = rendered.replace(/<span\b[^>]*>|<\/span>/g, "")
+      .replace(/&(lt|gt|quot|#39|#13|amp);/g, (_, name) => ({ lt: "<", gt: ">", quot: '"', "#39": "'", "#13": "\r", amp: "&" })[name]);
+    assert.equal(decoded, text);
   }), { numRuns: 300 });
 });
 
