@@ -89,7 +89,11 @@ test("React markup preserves source and escapes generated class prefixes", () =>
     const decoded = rendered.replace(/<[^>]*>/g, "")
       .replace(/&(lt|gt|quot|#x27|amp);/g, (_, name) => ({ lt: "<", gt: ">", quot: '"', "#x27": "'", amp: "&" })[name]);
     assert.equal(decoded, value);
-  }), { numRuns: 300 });
+    const classes = [...rendered.matchAll(/<span class="([^"]*)">/g)].map(match =>
+      match[1].replace(/&(lt|gt|quot|#x27|amp);/g, (_, name) => ({ lt: "<", gt: ">", quot: '\"', "#x27": "'", amp: "&" })[name]));
+    assert.deepEqual(classes, tokenize(value, tokenizers[index]).filter(token => token.kind !== "plain")
+      .map(token => classPrefix + token.kind.replaceAll("_", "-")));
+  }), { numRuns: 300, examples: [["true", '\" onmouseover=\"', 0]] });
 });
 
 test("browser and Node tokenization agree on generated input", async () => {
