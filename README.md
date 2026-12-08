@@ -204,3 +204,5 @@ Third-party copyright and permission notices are retained in `THIRD_PARTY_NOTICE
 ## Property-based tests
 
 Run `pnpm build && node --test test/properties.test.mjs` to check token tables, Unicode token coverage, and HTML and terminal source preservation with fast-check. Failing runs report a seed and shrink path for reproduction.
+
+Additional generated properties cover callback scanning, document-state isolation, line highlighting, every GraphQL fragment context, React escaping, and browser/Node parity. They run as part of the normal test suite.
