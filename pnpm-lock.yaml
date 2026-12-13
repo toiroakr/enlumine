@@ -199,7 +199,7 @@ snapshots:
 				"@twinkleplop/json": "0.1.10",
 				"@twinkleplop/sql": "0.1.10",
 				"@twinkleplop/typescript": "0.1.10",
-				"@types/node": "26.6.11",
+				"@types/node": "26.6.12",
 				"@types/react": "19.3.3",
 				"@typescript/native": "npm:typescript@7.0.2",
 				"esbuild": "0.28.2",
@@ -944,8 +944,8 @@ snapshots:
 			},
 		},
 
-		"@types/node@26.6.11": {
-			"integrity": "sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==",
+		"@types/node@26.6.12": {
+			"integrity": "sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==",
 			"dependencies": {
 				"undici-types": "8.9.0",
 			},
