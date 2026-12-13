@@ -34,7 +34,7 @@
     "@twinkleplop/json": "0.1.10",
     "@twinkleplop/sql": "0.1.10",
     "@twinkleplop/typescript": "0.1.10",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@types/react": "19.3.3",
     "@typescript/native": "npm:typescript@7.0.2",
     "esbuild": "0.28.2",
