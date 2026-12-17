@@ -200,7 +200,7 @@ snapshots:
 				"@twinkleplop/sql": "0.1.10",
 				"@twinkleplop/typescript": "0.1.10",
 				"@types/node": "26.6.12",
-				"@types/react": "19.3.3",
+				"@types/react": "19.3.4",
 				"@typescript/native": "npm:typescript@7.0.2",
 				"esbuild": "0.28.2",
 				"fast-check": "4.11.0",
@@ -253,7 +253,7 @@ snapshots:
 				"@enlumine/core": "workspace:*",
 				"@types/react": {
 					"specifier": "^18 || ^19",
-					"version": "19.3.3",
+					"version": "19.3.4",
 				},
 				"react": {
 					"specifier": "^18 || ^19",
@@ -952,8 +952,8 @@ snapshots:
 			},
 		},
 
-		"@types/react@19.3.3": {
-			"integrity": "sha512-K8uWpJc4teiuOPdiP1umjeA9rGMgVPiXuoL66fcS1QlwBT1WMqY8PORmub9FadopIs+RCW6siYEs7Lpq+vDlog==",
+		"@types/react@19.3.4": {
+			"integrity": "sha512-T+yZThgNTZ3fbdj82vUZZMO8JtHd6YiHXHhd65LkIyi8wrWmc3rMXgQsFM0M7AqNqkr+A0Yvvg9+Do6MlK5GbA==",
 			"dependencies": {
 				"csstype": "3.2.4",
 			},
