@@ -42,7 +42,7 @@
     "graphql": "17.1.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "rolldown": "1.5.0",
+    "rolldown": "1.5.1",
     "terser": "5.51.4",
     "typescript": "npm:@typescript/typescript6@6.0.2"
   },
