@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { stripVTControlCharacters } from "node:util";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { tokenize } from "../packages/core/dist/index.js";
 import json from "../packages/json/dist/index.js";
 import typescript from "../packages/typescript/dist/index.js";
@@ -25,7 +25,7 @@ for (const [language, tokenizer] of Object.entries(tokenizers)) {
     const input = language === "sql"
       ? fc.array(fc.integer({ min: 0, max: 127 }), { maxLength: 100 }).map(units => String.fromCharCode(...units))
       : source;
-    fc.assert(fc.property(input, text => {
+    await fc.assert(fc.property(input, text => {
       const actual = tokenizer(text);
       const expected = reference(text);
       if (language === "sql") fc.pre(!differsFromUpstream(actual, text));
@@ -38,8 +38,8 @@ for (const [language, tokenizer] of Object.entries(tokenizers)) {
   });
 }
 
-test("token ranges cover every code unit once and survive later tokenizations", () => {
-  fc.assert(fc.property(source, fc.constantFrom(...Object.keys(tokenizers)), (text, language) => {
+test("token ranges cover every code unit once and survive later tokenizations", async () => {
+  await fc.assert(fc.property(source, fc.constantFrom(...Object.keys(tokenizers)), (text, language) => {
     const tokenizer = tokenizers[language];
     const packed = tokenizer(text);
     const snapshot = structuredClone(packed);
@@ -57,8 +57,8 @@ test("token ranges cover every code unit once and survive later tokenizations", 
   }), { numRuns: 300 });
 });
 
-test("HTML highlighting preserves source text after tags and entities are decoded", () => {
-  fc.assert(fc.property(source, fc.constantFrom(...Object.keys(tokenizers)), (text, language) => {
+test("HTML highlighting preserves source text after tags and entities are decoded", async () => {
+  await fc.assert(fc.property(source, fc.constantFrom(...Object.keys(tokenizers)), (text, language) => {
     const rendered = html(text, { tokenizer: tokenizers[language] });
     const decoded = rendered.replace(/<span\b[^>]*>|<\/span>/g, "")
       .replace(/&(lt|gt|quot|#39|#13|amp);/g, (_, name) => ({ lt: "<", gt: ">", quot: '"', "#39": "'", "#13": "\r", amp: "&" })[name]);
@@ -66,13 +66,13 @@ test("HTML highlighting preserves source text after tags and entities are decode
   }), { numRuns: 300 });
 });
 
-test("terminal highlighting preserves printable Unicode and line endings at every color level", () => {
+test("terminal highlighting preserves printable Unicode and line endings at every color level", async () => {
   const printable = fc.oneof(
     fc.integer({ min: 0x20, max: 0x7e }).map(String.fromCodePoint),
     fc.integer({ min: 0xa0, max: 0x10ffff }).map(String.fromCodePoint),
     fc.constantFrom("\n", "\r\n", "\r", "\t"),
   );
-  fc.assert(fc.property(fc.array(printable, { maxLength: 100 }), chars => {
+  await fc.assert(fc.property(fc.array(printable, { maxLength: 100 }), chars => {
     const text = chars.join("");
     for (const colorLevel of [0, 1, 2, 3]) {
       assert.equal(stripVTControlCharacters(terminal(text, { tokenizer: json, theme: dark, colorLevel })), text);

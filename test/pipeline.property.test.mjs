@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { stripVTControlCharacters } from "node:util";
 import { fileURLToPath } from "node:url";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { build } from "esbuild";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
@@ -24,8 +24,8 @@ const text = fc.array(fc.oneof(
 const source = fc.array(text, { maxLength: 10 }).map(lines => lines.join("\n"));
 const tokenizers = [json, typescript, sql, graphql, null];
 
-test("callback scanning and collected tokens agree and merge adjacent normalized kinds", () => {
-  fc.assert(fc.property(source, fc.integer({ min: 0, max: tokenizers.length - 1 }), (value, index) => {
+test("callback scanning and collected tokens agree and merge adjacent normalized kinds", async () => {
+  await fc.assert(fc.property(source, fc.integer({ min: 0, max: tokenizers.length - 1 }), (value, index) => {
     const tokenizer = tokenizers[index];
     const collected = [];
     scan(value, tokenizer, (kind, start, end) => collected.push({ kind, start, end }));
@@ -39,8 +39,8 @@ test("callback scanning and collected tokens agree and merge adjacent normalized
 });
 
 for (const [language, tokenizer, styles] of [["sql", sqlLines, ansi.sql], ["graphql", graphqlLines, ansi.graphql]]) {
-  test(`${language} line tokenization owns results and resets state between documents`, () => {
-    fc.assert(fc.property(fc.array(text, { maxLength: 12 }), fc.array(text, { maxLength: 12 }), (lines, other) => {
+  test(`${language} line tokenization owns results and resets state between documents`, async () => {
+    await fc.assert(fc.property(fc.array(text, { maxLength: 12 }), fc.array(text, { maxLength: 12 }), (lines, other) => {
       const original = [...lines];
       const result = tokenizer(lines);
       const before = structuredClone(result);
@@ -64,8 +64,8 @@ for (const [language, tokenizer, styles] of [["sql", sqlLines, ansi.sql], ["grap
 }
 
 for (const context of ["selection", "fields", "arguments", "definitions", "value"]) {
-  test(`GraphQL ${context} fragments preserve ranges through malformed Unicode input`, () => {
-    fc.assert(fc.property(source, value => {
+  test(`GraphQL ${context} fragments preserve ranges through malformed Unicode input`, async () => {
+    await fc.assert(fc.property(source, value => {
       const packed = tokenizeFragment(value, context);
       const before = structuredClone(packed);
       const tokens = tokenize(value, () => packed);
@@ -83,8 +83,8 @@ for (const context of ["selection", "fields", "arguments", "definitions", "value
   });
 }
 
-test("React markup preserves source and escapes generated class prefixes", () => {
-  fc.assert(fc.property(source, text, fc.integer({ min: 0, max: tokenizers.length - 1 }), (value, classPrefix, index) => {
+test("React markup preserves source and escapes generated class prefixes", async () => {
+  await fc.assert(fc.property(source, text, fc.integer({ min: 0, max: tokenizers.length - 1 }), (value, classPrefix, index) => {
     const rendered = renderToStaticMarkup(createElement(Highlight, { source: value, tokenizer: tokenizers[index], classPrefix }));
     const decoded = rendered.replace(/<[^>]*>/g, "")
       .replace(/&(lt|gt|quot|#x27|amp);/g, (_, name) => ({ lt: "<", gt: ">", quot: '"', "#x27": "'", amp: "&" })[name]);
@@ -102,7 +102,7 @@ test("browser and Node tokenization agree on generated input", async () => {
     bundle: true, write: false, platform: "browser", format: "esm", logLevel: "silent",
   });
   const browser = await import(`data:text/javascript;base64,${Buffer.from(result.outputFiles[0].text).toString("base64")}`);
-  fc.assert(fc.property(source, value => {
+  await fc.assert(fc.property(source, value => {
     assert.deepEqual(browser.run(value), tokenize(value, json));
   }), { numRuns: 300 });
 });
