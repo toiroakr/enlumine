@@ -345,7 +345,7 @@ snapshots:
 				"launch-editor": "2.14.2",
 				"package-manager-detector": "1.10.0",
 				"semver": "7.8.6",
-				"tinyexec": "1.5.1",
+				"tinyexec": "1.6.0",
 			},
 		},
 
@@ -371,7 +371,7 @@ snapshots:
 			"engines": {"node": "^22.11 || ^24 || >=26"},
 			"dependencies": {
 				"package-manager-detector": "1.10.0",
-				"tinyexec": "1.5.1",
+				"tinyexec": "1.6.0",
 			},
 		},
 
@@ -392,7 +392,7 @@ snapshots:
 				"@changesets/types": "7.1.0",
 				"@manypkg/get-packages": "3.1.0",
 				"picomatch": "4.0.7",
-				"tinyexec": "1.5.1",
+				"tinyexec": "1.6.0",
 			},
 		},
 
@@ -1368,8 +1368,8 @@ snapshots:
 			},
 		},
 
-		"tinyexec@1.5.1": {
-			"integrity": "sha512-ncVVchJeBcLMSNzA59tp8kx2Z6KYoQxMexzwWxBAA5NctPBN2iJxAlfRAgIGAnnTCevY3MPO0MA2aPE070LYfw==",
+		"tinyexec@1.6.0": {
+			"integrity": "sha512-0NVlXz0MHQ2c6UkCEgasj3w0M8hMj3KBF1Gy35yH0yJtOowfcoRj3pei9jZYJz5a4Z4MMLL/S7/5d2Tg0fX4Cw==",
 			"engines": {"node": ">=18"},
 		},
 
