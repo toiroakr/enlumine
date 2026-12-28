@@ -1,5 +1,11 @@
 # @enlumine/react
 
+## 0.1.1
+
+### Patch Changes
+
+- 7fbf9e5: chore(deps): update dependency @types/react to v19.3.4
+
 ## 0.1.0
 
 ### Minor Changes
